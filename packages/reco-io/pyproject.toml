@@ -11,7 +11,7 @@ dependencies = [
   "reco-store",
   "reco-labels",
   "reco-relations",
-  "pypdf>=7.1",  # PDF 文本层读取
+  "pypdf>=7.2.0",  # PDF 文本层读取
   "zhconv>=1.4.3",  # 标签挖掘的繁简归一
 ]
 
